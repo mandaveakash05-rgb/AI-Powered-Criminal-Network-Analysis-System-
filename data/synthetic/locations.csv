@@ -1,0 +1,31 @@
+location_id,location_name,city
+L001,Satara Bus Stand,Satara
+L002,Pune Railway Station,Satara
+L003,Satara Bus Stand,Mumbai
+L004,Solapur Bus Stand,Solapur
+L005,Mumbai Airport,Pune
+L006,Satara Bus Stand,Solapur
+L007,Kolhapur Market,Satara
+L008,Mumbai Airport,Mumbai
+L009,Mumbai Central,Satara
+L010,Pune Camp,Pune
+L011,Kolhapur Railway Station,Satara
+L012,Kolhapur Railway Station,Satara
+L013,Kolhapur Railway Station,Pune
+L014,Mumbai Airport,Kolhapur
+L015,Pune Railway Station,Kolhapur
+L016,Pune Camp,Solapur
+L017,Pune Railway Station,Solapur
+L018,Mumbai Central,Solapur
+L019,Kolhapur Market,Pune
+L020,Satara Bus Stand,Solapur
+L021,Solapur Bus Stand,Pune
+L022,Pune Camp,Satara
+L023,Pune Camp,Mumbai
+L024,Solapur Market,Kolhapur
+L025,Solapur Bus Stand,Mumbai
+L026,Mumbai Central,Kolhapur
+L027,Pune Railway Station,Solapur
+L028,Kolhapur Market,Pune
+L029,Kolhapur Market,Pune
+L030,Pune Camp,Solapur

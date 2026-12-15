@@ -1,0 +1,195 @@
+person_id,name,node_type,priority_score,pagerank_score,betweenness_centrality,degree_centrality,closeness_centrality,eigenvector_centrality,classified_role,total_connections
+P037,Person 37,person,0.0626,0.0157,0.0655,0.171,0.4503,0.0,Syndicate Ringleader,33
+P028,Person 28,person,0.0578,0.0144,0.056,0.1658,0.446,0.0,Network Broker / Facilitator,32
+P048,Person 48,person,0.0564,0.0144,0.058,0.1554,0.4284,0.0,Network Broker / Facilitator,30
+P031,Person 31,person,0.0422,0.0106,0.0418,0.1192,0.4169,0.0,Network Broker / Facilitator,23
+P029,Person 29,person,0.0374,0.0096,0.0263,0.1244,0.4294,0.0,Network Broker / Facilitator,24
+P059,Person 59,person,0.0353,0.0092,0.0237,0.1192,0.4386,0.0,Network Broker / Facilitator,23
+P054,Person 54,person,0.0343,0.0087,0.027,0.1088,0.4265,0.0,Network Broker / Facilitator,21
+P043,Person 43,person,0.0342,0.009,0.0207,0.1192,0.4304,0.0,Network Broker / Facilitator,23
+P020,Person 20,person,0.034,0.0086,0.0263,0.1088,0.4375,0.0,Network Broker / Facilitator,21
+P009,Kunal Mane,person,0.0327,0.0084,0.0257,0.1036,0.4324,0.0,Network Broker / Facilitator,20
+P071,Person 71,person,0.0326,0.0084,0.0256,0.1036,0.4284,0.0,Network Broker / Facilitator,20
+P007,Nikhil Shinde,person,0.0319,0.0085,0.0204,0.1088,0.4178,0.0,Network Broker / Facilitator,21
+L023,Pune Camp,location,0.0317,0.0092,0.0133,0.1192,0.4235,0.0,Communication Hub,23
+L003,Satara Bus Stand,location,0.0317,0.0092,0.0133,0.1192,0.4235,0.0,Communication Hub,23
+L008,Mumbai Airport,location,0.0317,0.0092,0.0133,0.1192,0.4235,0.0,Communication Hub,23
+L025,Solapur Bus Stand,location,0.0317,0.0092,0.0133,0.1192,0.4235,0.0,Communication Hub,23
+L004,Solapur Bus Stand,location,0.0312,0.0089,0.0093,0.1244,0.4334,0.0,Communication Hub,24
+L016,Pune Camp,location,0.0312,0.0089,0.0093,0.1244,0.4334,0.0,Communication Hub,24
+L020,Satara Bus Stand,location,0.0312,0.0089,0.0093,0.1244,0.4334,0.0,Communication Hub,24
+L017,Pune Railway Station,location,0.0312,0.0089,0.0093,0.1244,0.4334,0.0,Communication Hub,24
+L027,Pune Railway Station,location,0.0312,0.0089,0.0093,0.1244,0.4334,0.0,Communication Hub,24
+L018,Mumbai Central,location,0.0312,0.0089,0.0093,0.1244,0.4334,0.0,Communication Hub,24
+L030,Pune Camp,location,0.0312,0.0089,0.0093,0.1244,0.4334,0.0,Communication Hub,24
+L006,Satara Bus Stand,location,0.0312,0.0089,0.0093,0.1244,0.4334,0.0,Communication Hub,24
+P061,Person 61,person,0.031,0.0082,0.0271,0.0933,0.4235,0.0,Network Broker / Facilitator,18
+P017,Person 17,person,0.0307,0.0081,0.0175,0.1088,0.4471,0.0,Communication Hub,21
+P080,Person 80,person,0.0306,0.0083,0.0201,0.1036,0.4216,0.0,Network Broker / Facilitator,20
+P033,Person 33,person,0.0302,0.0081,0.0188,0.1036,0.4006,0.0,Communication Hub,20
+P016,Person 16,person,0.0297,0.008,0.0176,0.1036,0.4032,0.0,Communication Hub,20
+P078,Person 78,person,0.0293,0.008,0.0166,0.1036,0.415,0.0,Communication Hub,20
+P091,Person 91,person,0.029,0.0076,0.0219,0.0933,0.4294,0.0,Network Broker / Facilitator,18
+L010,Pune Camp,location,0.0289,0.0084,0.009,0.114,0.4274,0.0,Communication Hub,22
+L021,Solapur Bus Stand,location,0.0289,0.0084,0.009,0.114,0.4274,0.0,Communication Hub,22
+L028,Kolhapur Market,location,0.0289,0.0084,0.009,0.114,0.4274,0.0,Communication Hub,22
+L005,Mumbai Airport,location,0.0289,0.0084,0.009,0.114,0.4274,0.0,Communication Hub,22
+L013,Kolhapur Railway Station,location,0.0289,0.0084,0.009,0.114,0.4274,0.0,Communication Hub,22
+L029,Kolhapur Market,location,0.0289,0.0084,0.009,0.114,0.4274,0.0,Communication Hub,22
+L019,Kolhapur Market,location,0.0289,0.0084,0.009,0.114,0.4274,0.0,Communication Hub,22
+P056,Person 56,person,0.0287,0.0079,0.0119,0.1088,0.4274,0.0,Communication Hub,21
+P014,Person 14,person,0.0284,0.0078,0.0112,0.1088,0.405,0.0,Communication Hub,21
+P060,Person 60,person,0.0283,0.0075,0.0172,0.0984,0.4438,0.0,Communication Hub,19
+P074,Person 74,person,0.0276,0.0073,0.0154,0.0984,0.4265,0.0,Communication Hub,19
+P055,Person 55,person,0.027,0.0073,0.0196,0.0881,0.4024,0.0,Communication Hub,17
+P063,Person 63,person,0.0268,0.0073,0.0131,0.0984,0.4197,0.0,Communication Hub,19
+P053,Person 53,person,0.0266,0.0075,0.0121,0.0984,0.4169,0.0,Communication Hub,19
+P075,Person 75,person,0.0264,0.0072,0.0122,0.0984,0.4265,0.0,Communication Hub,19
+P041,Person 41,person,0.0262,0.0071,0.0174,0.0881,0.4122,0.0,Communication Hub,17
+P018,Person 18,person,0.0261,0.0071,0.0231,0.0777,0.3702,0.0,Network Broker / Facilitator,15
+P011,Person 11,person,0.026,0.007,0.0258,0.0725,0.3963,0.0,Network Broker / Facilitator,14
+P068,Person 68,person,0.0259,0.0071,0.0167,0.0881,0.3946,0.0,Communication Hub,17
+P013,Person 13,person,0.0257,0.0073,0.0159,0.0881,0.398,0.0,Communication Hub,17
+P100,Person 100,person,0.0257,0.0072,0.016,0.0881,0.393,0.0,Communication Hub,17
+P035,Person 35,person,0.0253,0.0069,0.0121,0.0933,0.4265,0.0,Communication Hub,18
+P004,Sagar Jadhav,person,0.0253,0.0071,0.015,0.0881,0.3888,0.0,Communication Hub,17
+P019,Person 19,person,0.0252,0.007,0.0145,0.0881,0.3905,0.0,Communication Hub,17
+P090,Person 90,person,0.0247,0.007,0.0163,0.0829,0.4041,0.0,Communication Hub,16
+P098,Person 98,person,0.0246,0.0069,0.0161,0.0829,0.4059,0.0,Communication Hub,16
+P081,Person 81,person,0.0244,0.0068,0.0096,0.0933,0.4206,0.0,Communication Hub,18
+P079,Person 79,person,0.0244,0.0069,0.0155,0.0829,0.3872,0.0,Communication Hub,16
+P083,Person 83,person,0.0242,0.0067,0.0092,0.0933,0.4068,0.0,Communication Hub,18
+P058,Person 58,person,0.0242,0.0068,0.015,0.0829,0.4141,0.0,Communication Hub,16
+P015,Person 15,person,0.0241,0.0066,0.0238,0.0674,0.3777,0.0,Network Broker / Facilitator,13
+P082,Person 82,person,0.0239,0.0067,0.0141,0.0829,0.4059,0.0,Communication Hub,16
+P099,Person 99,person,0.0238,0.0066,0.0109,0.0881,0.4274,0.0,Communication Hub,17
+P084,Person 84,person,0.0237,0.0065,0.0167,0.0777,0.4086,0.0,Network Associate,15
+P076,Person 76,person,0.0235,0.0067,0.0102,0.0881,0.4169,0.0,Communication Hub,17
+P086,Person 86,person,0.0234,0.0068,0.0069,0.0933,0.4059,0.0,Communication Hub,18
+P044,Person 44,person,0.0226,0.0063,0.0108,0.0829,0.4235,0.0,Communication Hub,16
+P001,Rahul Patil,person,0.0225,0.0064,0.0134,0.0777,0.3808,0.0,Network Associate,15
+P096,Person 96,person,0.0225,0.0066,0.0072,0.0881,0.4077,0.0,Communication Hub,17
+P046,Person 46,person,0.0223,0.0063,0.0071,0.0881,0.398,0.0,Communication Hub,17
+P050,Person 50,person,0.0223,0.0063,0.0161,0.0725,0.3921,0.0,Network Associate,14
+P064,Person 64,person,0.0223,0.0064,0.016,0.0725,0.38,0.0,Network Associate,14
+P057,Person 57,person,0.0223,0.0064,0.0101,0.0829,0.4086,0.0,Communication Hub,16
+P032,Person 32,person,0.0221,0.0064,0.0063,0.0881,0.4122,0.0,Communication Hub,17
+P006,Rohit Deshmukh,person,0.0218,0.0063,0.0086,0.0829,0.3963,0.0,Communication Hub,16
+P095,Person 95,person,0.0218,0.0063,0.0086,0.0829,0.4086,0.0,Communication Hub,16
+P073,Person 73,person,0.0218,0.006,0.0118,0.0777,0.4216,0.0,Network Associate,15
+P045,Person 45,person,0.0216,0.0062,0.0082,0.0829,0.393,0.0,Communication Hub,16
+P021,Person 21,person,0.0214,0.0061,0.0076,0.0829,0.3938,0.0,Communication Hub,16
+P010,Sachin Chavan,person,0.0213,0.0064,0.004,0.0881,0.3997,0.0,Communication Hub,17
+P042,Person 42,person,0.0212,0.0061,0.0101,0.0777,0.4006,0.0,Network Associate,15
+P052,Person 52,person,0.0212,0.0061,0.0101,0.0777,0.4059,0.0,Network Associate,15
+P034,Person 34,person,0.0212,0.0061,0.007,0.0829,0.3955,0.0,Communication Hub,16
+L001,Satara Bus Stand,location,0.021,0.0066,0.006,0.0829,0.4131,0.0,Communication Hub,16
+L002,Pune Railway Station,location,0.021,0.0066,0.006,0.0829,0.4131,0.0,Communication Hub,16
+L022,Pune Camp,location,0.021,0.0066,0.006,0.0829,0.4131,0.0,Communication Hub,16
+P005,Akash Pawar,person,0.021,0.0061,0.0124,0.0725,0.3832,0.0,Network Associate,14
+L011,Kolhapur Railway Station,location,0.021,0.0066,0.006,0.0829,0.4131,0.0,Communication Hub,16
+L012,Kolhapur Railway Station,location,0.021,0.0066,0.006,0.0829,0.4131,0.0,Communication Hub,16
+L007,Kolhapur Market,location,0.021,0.0066,0.006,0.0829,0.4131,0.0,Communication Hub,16
+L009,Mumbai Central,location,0.021,0.0066,0.006,0.0829,0.4131,0.0,Communication Hub,16
+P039,Person 39,person,0.0209,0.006,0.0152,0.0674,0.3997,0.0,Network Associate,13
+P024,Person 24,person,0.0209,0.0062,0.0062,0.0829,0.4032,0.0,Communication Hub,16
+P077,Person 77,person,0.0209,0.0058,0.0124,0.0725,0.4131,0.0,Network Associate,14
+P072,Person 72,person,0.0208,0.0062,0.006,0.0829,0.3989,0.0,Communication Hub,16
+P051,Person 51,person,0.0206,0.0059,0.0086,0.0777,0.3938,0.0,Network Associate,15
+P066,Person 66,person,0.0205,0.0058,0.0112,0.0725,0.3963,0.0,Network Associate,14
+P049,Person 49,person,0.0201,0.0059,0.0071,0.0777,0.4104,0.0,Network Associate,15
+P025,Person 25,person,0.0198,0.0059,0.0062,0.0777,0.3955,0.0,Network Associate,15
+P002,Amit Sharma,person,0.0195,0.0058,0.0055,0.0777,0.388,0.0,Network Associate,15
+P008,Pratik Joshi,person,0.0194,0.0056,0.0084,0.0725,0.4113,0.0,Network Associate,14
+P069,Person 69,person,0.0193,0.0058,0.0048,0.0777,0.3913,0.0,Network Associate,15
+P089,Person 89,person,0.0193,0.0057,0.0081,0.0725,0.4041,0.0,Network Associate,14
+P022,Person 22,person,0.0192,0.0057,0.0048,0.0777,0.3856,0.0,Network Associate,15
+P023,Person 23,person,0.0192,0.0057,0.0077,0.0725,0.3913,0.0,Network Associate,14
+P097,Person 97,person,0.0191,0.0057,0.0074,0.0725,0.3938,0.0,Network Associate,14
+P070,Person 70,person,0.019,0.0057,0.007,0.0725,0.4077,0.0,Network Associate,14
+L014,Mumbai Airport,location,0.0189,0.006,0.0035,0.0777,0.393,0.0,Linked Location,15
+L015,Pune Railway Station,location,0.0189,0.006,0.0035,0.0777,0.393,0.0,Linked Location,15
+L026,Mumbai Central,location,0.0189,0.006,0.0035,0.0777,0.393,0.0,Linked Location,15
+L024,Solapur Market,location,0.0189,0.006,0.0035,0.0777,0.393,0.0,Linked Location,15
+P094,Person 94,person,0.0188,0.0055,0.0128,0.0622,0.3872,0.0,Network Associate,12
+P087,Person 87,person,0.0188,0.0056,0.0067,0.0725,0.4086,0.0,Network Associate,14
+P065,Person 65,person,0.0186,0.0057,0.006,0.0725,0.3913,0.0,Network Associate,14
+P026,Person 26,person,0.0182,0.0054,0.0052,0.0725,0.388,0.0,Network Associate,14
+P085,Person 85,person,0.0179,0.0053,0.0073,0.0674,0.4006,0.0,Network Associate,13
+P093,Person 93,person,0.0177,0.0053,0.0068,0.0674,0.4077,0.0,Network Associate,13
+P038,Person 38,person,0.0174,0.0053,0.0058,0.0674,0.3989,0.0,Network Associate,13
+P092,Person 92,person,0.0174,0.0052,0.0118,0.057,0.3539,0.0,Network Associate,11
+P088,Person 88,person,0.0171,0.0054,0.0048,0.0674,0.3762,0.0,Network Associate,13
+P067,Person 67,person,0.0164,0.0051,0.0032,0.0674,0.3732,0.0,Network Associate,13
+P030,Person 30,person,0.0161,0.0049,0.0055,0.0622,0.4095,0.0,Network Associate,12
+P036,Person 36,person,0.0158,0.005,0.0048,0.0622,0.3896,0.0,Network Associate,12
+P062,Person 62,person,0.0157,0.005,0.0043,0.0622,0.3864,0.0,Network Associate,12
+P012,Person 12,person,0.0156,0.0049,0.0042,0.0622,0.3989,0.0,Network Associate,12
+P003,Vijay More,person,0.0134,0.0043,0.0103,0.0415,0.339,0.0,Network Associate,8
+P040,Person 40,person,0.0131,0.0043,0.0036,0.0518,0.3702,0.0,Network Associate,10
+P027,Person 27,person,0.0123,0.0042,0.0013,0.0518,0.3486,0.0,Network Associate,10
+P047,Person 47,person,0.0104,0.0036,0.0023,0.0415,0.3546,0.0,Network Associate,8
+nlp_location_Pune,Pune,location,0.0039,0.002,0.0002,0.0155,0.3486,0.0,Linked Location,3
+nlp_location_Railway Station,Railway Station,location,0.0039,0.002,0.0002,0.0155,0.3486,0.0,Linked Location,3
+nlp_location_Central Market,Central Market,location,0.0039,0.002,0.0002,0.0155,0.3486,0.0,Linked Location,3
+nlp_organization_ABC Organization,ABC Organization,organization,0.0039,0.002,0.0002,0.0155,0.3486,0.0,Linked Organization,3
+nlp_vehicle_MH12AB1234,MH12AB1234,vehicle,0.0039,0.002,0.0002,0.0155,0.3486,0.0,Linked Vehicle,3
+nlp_phone_9123456780,9123456780,phone,0.0039,0.002,0.0002,0.0155,0.3486,0.0,Linked Phone,3
+nlp_phone_9876543210,9876543210,phone,0.0039,0.002,0.0002,0.0155,0.3486,0.0,Linked Phone,3
+nlp_person_Person 48,Person 48,person,0.0038,0.0021,0.0,0.0155,0.2985,0.0,Network Associate,3
+nlp_person_Person 28,Person 28,person,0.0038,0.002,0.0,0.0155,0.3069,0.0,Network Associate,3
+nlp_person_Person 37,Person 37,person,0.0038,0.0021,0.0,0.0155,0.309,0.0,Network Associate,3
+V036,V036,vehicle,0.0015,0.0012,0.0,0.0052,0.273,0.0,Linked Vehicle,1
+V049,V049,vehicle,0.0015,0.0012,0.0,0.0052,0.273,0.0,Linked Vehicle,1
+V004,V004,vehicle,0.0015,0.0012,0.0,0.0052,0.2826,0.0,Linked Vehicle,1
+V001,V001,vehicle,0.0015,0.0012,0.0,0.0052,0.2985,0.0,Linked Vehicle,1
+V038,V038,vehicle,0.0015,0.0012,0.0,0.0052,0.309,0.0,Linked Vehicle,1
+V005,V005,vehicle,0.0015,0.0012,0.0,0.0052,0.2985,0.0,Linked Vehicle,1
+V016,V016,vehicle,0.0015,0.0012,0.0,0.0052,0.309,0.0,Linked Vehicle,1
+V014,V014,vehicle,0.0015,0.0012,0.0,0.0052,0.269,0.0,Linked Vehicle,1
+V010,V010,vehicle,0.0015,0.0012,0.0,0.0052,0.2603,0.0,Linked Vehicle,1
+V026,V026,vehicle,0.0015,0.0012,0.0,0.0052,0.2826,0.0,Linked Vehicle,1
+V027,V027,vehicle,0.0015,0.0012,0.0,0.0052,0.2522,0.0,Linked Vehicle,1
+V019,V019,vehicle,0.0015,0.0012,0.0,0.0052,0.269,0.0,Linked Vehicle,1
+V007,V007,vehicle,0.0014,0.0011,0.0,0.0052,0.2787,0.0,Linked Vehicle,1
+V006,V006,vehicle,0.0014,0.0011,0.0,0.0052,0.299,0.0,Linked Vehicle,1
+V002,V002,vehicle,0.0014,0.0012,0.0,0.0052,0.2929,0.0,Linked Vehicle,1
+V008,V008,vehicle,0.0014,0.0011,0.0,0.0052,0.2906,0.0,Linked Vehicle,1
+V003,V003,vehicle,0.0014,0.0012,0.0,0.0052,0.2804,0.0,Linked Vehicle,1
+V018,V018,vehicle,0.0014,0.0012,0.0,0.0052,0.2865,0.0,Linked Vehicle,1
+V009,V009,vehicle,0.0014,0.0012,0.0,0.0052,0.2834,0.0,Linked Vehicle,1
+V011,V011,vehicle,0.0014,0.0012,0.0,0.0052,0.2887,0.0,Linked Vehicle,1
+V012,V012,vehicle,0.0014,0.0011,0.0,0.0052,0.2995,0.0,Linked Vehicle,1
+V013,V013,vehicle,0.0014,0.0011,0.0,0.0052,0.2796,0.0,Linked Vehicle,1
+V030,V030,vehicle,0.0014,0.0011,0.0,0.0052,0.3029,0.0,Linked Vehicle,1
+V029,V029,vehicle,0.0014,0.0012,0.0,0.0052,0.3069,0.0,Linked Vehicle,1
+V028,V028,vehicle,0.0014,0.0011,0.0,0.0052,0.2847,0.0,Linked Vehicle,1
+V025,V025,vehicle,0.0014,0.0012,0.0,0.0052,0.2746,0.0,Linked Vehicle,1
+V023,V023,vehicle,0.0014,0.0011,0.0,0.0052,0.2915,0.0,Linked Vehicle,1
+V024,V024,vehicle,0.0014,0.0012,0.0,0.0052,0.2779,0.0,Linked Vehicle,1
+V021,V021,vehicle,0.0014,0.0011,0.0,0.0052,0.299,0.0,Linked Vehicle,1
+V022,V022,vehicle,0.0014,0.0012,0.0,0.0052,0.2961,0.0,Linked Vehicle,1
+V015,V015,vehicle,0.0014,0.0012,0.0,0.0052,0.2758,0.0,Linked Vehicle,1
+V017,V017,vehicle,0.0014,0.0012,0.0,0.0052,0.2961,0.0,Linked Vehicle,1
+V020,V020,vehicle,0.0014,0.0012,0.0,0.0052,0.2874,0.0,Linked Vehicle,1
+V047,V047,vehicle,0.0014,0.0011,0.0,0.0052,0.3034,0.0,Linked Vehicle,1
+V043,V043,vehicle,0.0014,0.0012,0.0,0.0052,0.2929,0.0,Linked Vehicle,1
+V044,V044,vehicle,0.0014,0.0011,0.0,0.0052,0.2976,0.0,Linked Vehicle,1
+V045,V045,vehicle,0.0014,0.0011,0.0,0.0052,0.2874,0.0,Linked Vehicle,1
+V046,V046,vehicle,0.0014,0.0011,0.0,0.0052,0.2952,0.0,Linked Vehicle,1
+V031,V031,vehicle,0.0014,0.0011,0.0,0.0052,0.2985,0.0,Linked Vehicle,1
+V050,V050,vehicle,0.0014,0.0012,0.0,0.0052,0.2742,0.0,Linked Vehicle,1
+V048,V048,vehicle,0.0014,0.0011,0.0,0.0052,0.3005,0.0,Linked Vehicle,1
+V032,V032,vehicle,0.0014,0.0012,0.0,0.0052,0.2779,0.0,Linked Vehicle,1
+V034,V034,vehicle,0.0014,0.0011,0.0,0.0052,0.2817,0.0,Linked Vehicle,1
+V033,V033,vehicle,0.0014,0.0011,0.0,0.0052,0.2919,0.0,Linked Vehicle,1
+V035,V035,vehicle,0.0014,0.0012,0.0,0.0052,0.2856,0.0,Linked Vehicle,1
+V037,V037,vehicle,0.0014,0.0011,0.0,0.0052,0.2809,0.0,Linked Vehicle,1
+V039,V039,vehicle,0.0014,0.0012,0.0,0.0052,0.2929,0.0,Linked Vehicle,1
+V040,V040,vehicle,0.0014,0.0012,0.0,0.0052,0.2843,0.0,Linked Vehicle,1
+V041,V041,vehicle,0.0014,0.0011,0.0,0.0052,0.2861,0.0,Linked Vehicle,1
+V042,V042,vehicle,0.0014,0.0011,0.0,0.0052,0.2933,0.0,Linked Vehicle,1
+nlp_organization_ABC Syndicate,ABC Syndicate,organization,0.0003,0.0008,0.0,0.0,0.0,0.0,Linked Organization,0
+nlp_account_ACC987654,ACC987654,account,0.0003,0.0008,0.0,0.0,0.0,0.0,Linked Account,0
+nlp_weapon_Glock 19,Glock 19,weapon,0.0003,0.0008,0.0,0.0,0.0,0.0,Linked Weapon,0
+nlp_weapon_Glock,Glock,weapon,0.0003,0.0008,0.0,0.0,0.0,0.0,Linked Weapon,0
